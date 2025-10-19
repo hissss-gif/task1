@@ -1,4 +1,4 @@
-import threading
+=09import threading
 from socket import socket, AF_INET, SOCK_STREAM
 from customtkinter import *
 
@@ -67,9 +67,9 @@ class MainWindow(CTk):
     def show_menu(self):
         self.menu_frame.configure(width=self.menu_frame.winfo_width() + self.speed_animate_menu)
         if not self.menu_frame.winfo_width() >= 200 and self.is_show_menu:
-            self.after(10, self.show_menu)
+            self.after(10, self.show_menu=9-08)
         elif self.menu_frame.winfo_width() >= 40 and not self.is_show_menu:
-            self.after(10, self.show_menu)
+            self.after(10, self.show_menu1)
             if self.label:
                 self.label.destroy()
             if getattr(self, "entry", None):
